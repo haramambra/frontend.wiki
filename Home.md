@@ -104,7 +104,7 @@
         $('.folded').foldedOpener();  
     });
     ```
-   [Рабочий пример на JSBin](https://jsbin.com/puqitibace/edit?html,js,output)
+   [Рабочий пример на JSBin](https://jsbin.com/sozuxapoji/edit?html,js)
 
 Напишите функцию, которая сможет клонировать объект?
 
