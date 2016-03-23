@@ -91,6 +91,17 @@ var mass = {1: a, 2:b, 3:c};
 
 - Каков будет результат выполнения функции в каждом конкретном случае? Почему?
 
+   ```javascript
+    typeof typeof trololo;
+   ```
+
+   ```javascript
+    function trololo(){
+        return null == 0;
+    }; 
+    trololo();
+    ```
+
     ```javascript
     function trololo(){
         return this;
@@ -110,7 +121,7 @@ var mass = {1: a, 2:b, 3:c};
         var a = 1; 
         return a;
     }; 
-    ololo(11); 
+    trololo(11); 
     ```
 
     ```javascript
@@ -121,6 +132,12 @@ var mass = {1: a, 2:b, 3:c};
     }; 
     trololo(11); 
     ```
+- Какое значение будет в firstBox.a?
+   ```javascript
+   var firstBox = secondBox = {};
+   firstBox.a = 1;
+   secondBox.a = 2;
+   ```
 
 - Написать пример вызова функции в контексте объекта `books`.
     ```javascript
