@@ -166,23 +166,23 @@
         }
     }).method();
     ```
-```javascript
-function Book() {
-    this.name = 'foo'
-}
-
-Book.prototype = {
-    getName: function() {
-        return this.name;
+    ```javascript
+    function Book() {
+        this.name = 'foo'
     }
-}
-var book = new Book();
 
-Book.prototype.getUpperName = function() {
-    return this.getName().toUpperCase();
-}
-book.getUpperName();
-```
+    Book.prototype = {
+        getName: function() {
+            return this.name;
+        }
+    }
+    var book = new Book();
+
+    Book.prototype.getUpperName = function() {
+        return this.getName().toUpperCase();
+    }
+    book.getUpperName();
+    ```
 
 - Какое значение будет в firstBox.a?
    ```javascript
