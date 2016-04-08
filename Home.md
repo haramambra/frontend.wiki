@@ -146,6 +146,26 @@
     }; 
     trololo(11); 
     ```
+
+    ```javascript
+    (function () {
+       return
+           {
+             status: true
+           };
+    })();
+    ```
+
+    ```javascript
+    ({
+       method: function() {
+        (
+            function() {
+                alert(this);
+            })();
+        }
+    }).method();
+    ```
 - Какое значение будет в firstBox.a?
    ```javascript
    var firstBox = secondBox = {};
